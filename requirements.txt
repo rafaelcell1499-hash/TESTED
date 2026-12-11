@@ -1,0 +1,16 @@
+# --- GUI (this app) ---
+customtkinter>=5.2
+matplotlib>=3.7
+
+# --- RVC itself ---
+# Install RVC's own dependencies in its folder/venv (Python 3.10):
+#   pip install torch torchvision torchaudio   (CPU build, from https://pytorch.org)
+#   pip install -r requirements.txt             (inside the RVC folder)
+# Do NOT install the NVIDIA/CUDA requirements file - it causes CUDA errors on AMD.
+
+# --- AMD notes ---
+# Windows (optional, experimental, NOT needed for CPU training):
+#   torch-directml          <- pins an exact torch version; install it in a SEPARATE venv
+#                              (or accept that it may downgrade torch). Use RVC's requirements-dml.txt.
+# Linux only:
+#   RVC's requirements-amd.txt (ROCm builds of torch)
